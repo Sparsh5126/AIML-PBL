@@ -15,12 +15,19 @@ The project is divided into multiple phases including data cleaning, exploratory
 AIML-PBL/
 │── Phase 1/
 │     └── data_cleaning.ipynb
+│     └── heart_disease_prediction_raw.csv
+│     └── heart_disease_prediction_cleaned.csv
+│     └── Phase_1_Report.docx
 │── Phase 2/
 │     └── EDA.ipynb
+│     └── heart_disease_prediction_cleaned.csv
+│     └── Phase_2_Report.docx
 │── Phase 3/
 │     └── main.ipynb
-│── dataset/
 │     └── heart_disease_prediction_raw.csv
+│     └── heart_disease_prediction_cleaned.csv
+│     └── Phase_3_Report.docx
+
 ```
 
 ---
