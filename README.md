@@ -12,7 +12,7 @@ The project is divided into multiple phases including data cleaning, exploratory
 ## Project Structure
 
 ```
-AIML-PBL/
+Heart-Disease-Prediction-ML-Model/
 │── Phase 1/
 │     └── data_cleaning.ipynb
 │     └── heart_disease_prediction_raw.csv
